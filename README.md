@@ -17,7 +17,7 @@ node fsd-prep/01-javascript/02-closures/practice.js
 ### 01 JavaScript
 | # | Topic | Notes | Practice done? |
 |---|---|---|---|
-| 01 | Variables, Scope & Hoisting | [notes](01-javascript/01-variables-hoisting/notes.md) | ⬜ |
+| 01 | Variables, Scope & Hoisting | [notes](01-javascript/01-variables-hoisting/notes.md) | ✅ 8/10 (revise: IIFE) |
 | 02 | Closures | [notes](01-javascript/02-closures/notes.md) | ⬜ |
 | 03 | `this` keyword | — | ⬜ |
 | 04 | Event loop, Promises, async/await | — | ⬜ |
